@@ -1,0 +1,1576 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineSystem.cmake:218 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26200 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64"
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.22000.0\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
+        - "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug"
+        - "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\deps"
+        - "C:\\Users\\gianc\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
+        - "c:\\Users\\gianc\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\gianc\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\gianc\\Downloads\\apache-maven-3.9.9\\bin"
+        - "C:\\Program Files\\Steel Bank Common Lisp\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\gianc\\.cargo\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\gianc\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\gianc\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\gianc\\AppData\\Roaming\\npm"
+        - "C:\\Users\\gianc\\.dotnet\\tools"
+        - "C:\\Users\\gianc\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts"
+        - "C:\\Users\\gianc\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin"
+      CMAKE_INSTALL_PREFIX: "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out"
+      ENV{INCLUDE}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\include"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.22000.0\\ucrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.22000.0\\um"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.22000.0\\cppwinrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.22000.0\\winrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.22000.0\\shared"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: -nologo;-MD;-Brepro;-W0
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 17.12.12+1cce77968 for .NET Framework
+      Build started 11/07/2026 03:20:08 p. m..
+      
+      Project "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\4.4.0\\CompilerIdC\\CompilerIdC.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdC.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\4.4.0\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
+      Done Building Project "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\4.4.0\\CompilerIdC\\CompilerIdC.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:00.63
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:102 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.22000.0/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/deps/"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/gianc/Downloads/apache-maven-3.9.9/bin/"
+      - "C:/Program Files/Steel Bank Common Lisp/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/gianc/.cargo/bin/"
+      - "C:/Users/gianc/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/gianc/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/gianc/AppData/Local/Python/bin/"
+      - "C:/Users/gianc/AppData/Roaming/npm/"
+      - "C:/Users/gianc/.dotnet/tools/"
+      - "C:/Users/gianc/AppData/Local/Python/pythoncore-3.14-64/Scripts/"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64"
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.22000.0\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
+        - "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug"
+        - "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\deps"
+        - "C:\\Users\\gianc\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
+        - "c:\\Users\\gianc\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\gianc\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\gianc\\Downloads\\apache-maven-3.9.9\\bin"
+        - "C:\\Program Files\\Steel Bank Common Lisp\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\gianc\\.cargo\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\gianc\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\gianc\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\gianc\\AppData\\Roaming\\npm"
+        - "C:\\Users\\gianc\\.dotnet\\tools"
+        - "C:\\Users\\gianc\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts"
+        - "C:\\Users\\gianc\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin"
+      CMAKE_INSTALL_PREFIX: "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.22000.0/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/deps/"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/gianc/Downloads/apache-maven-3.9.9/bin/"
+      - "C:/Program Files/Steel Bank Common Lisp/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/gianc/.cargo/bin/"
+      - "C:/Users/gianc/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/gianc/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/gianc/AppData/Local/Python/bin/"
+      - "C:/Users/gianc/AppData/Roaming/npm/"
+      - "C:/Users/gianc/.dotnet/tools/"
+      - "C:/Users/gianc/AppData/Local/Python/pythoncore-3.14-64/Scripts/"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.22000.0/x64/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.22000.0/x64/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.22000.0/x64/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/lld-link"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/lld-link.com"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/lld-link.exe"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/lld-link"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/deps/lld-link.com"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/deps/lld-link.exe"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/deps/lld-link"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/lld-link.com"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/lld-link.exe"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/lld-link"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.com"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.exe"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.com"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.exe"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Users/gianc/Downloads/apache-maven-3.9.9/bin/lld-link.com"
+      - "C:/Users/gianc/Downloads/apache-maven-3.9.9/bin/lld-link.exe"
+      - "C:/Users/gianc/Downloads/apache-maven-3.9.9/bin/lld-link"
+      - "C:/Program Files/Steel Bank Common Lisp/lld-link.com"
+      - "C:/Program Files/Steel Bank Common Lisp/lld-link.exe"
+      - "C:/Program Files/Steel Bank Common Lisp/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/Scripts/lld-link.com"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/Scripts/lld-link.exe"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/Scripts/lld-link"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/lld-link.com"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/lld-link.exe"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/lld-link"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/gianc/.cargo/bin/lld-link.com"
+      - "C:/Users/gianc/.cargo/bin/lld-link.exe"
+      - "C:/Users/gianc/.cargo/bin/lld-link"
+      - "C:/Users/gianc/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/gianc/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/gianc/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/gianc/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/gianc/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/gianc/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/msys64/ucrt64/bin/lld-link.com"
+      - "C:/msys64/ucrt64/bin/lld-link.exe"
+      - "C:/msys64/ucrt64/bin/lld-link"
+      - "C:/Users/gianc/AppData/Local/Python/bin/lld-link.com"
+      - "C:/Users/gianc/AppData/Local/Python/bin/lld-link.exe"
+      - "C:/Users/gianc/AppData/Local/Python/bin/lld-link"
+      - "C:/Users/gianc/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/gianc/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/gianc/AppData/Roaming/npm/lld-link"
+      - "C:/Users/gianc/.dotnet/tools/lld-link.com"
+      - "C:/Users/gianc/.dotnet/tools/lld-link.exe"
+      - "C:/Users/gianc/.dotnet/tools/lld-link"
+      - "C:/Users/gianc/AppData/Local/Python/pythoncore-3.14-64/Scripts/lld-link.com"
+      - "C:/Users/gianc/AppData/Local/Python/pythoncore-3.14-64/Scripts/lld-link.exe"
+      - "C:/Users/gianc/AppData/Local/Python/pythoncore-3.14-64/Scripts/lld-link"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/lld-link.com"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/lld-link.exe"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64"
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.22000.0\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
+        - "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug"
+        - "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\deps"
+        - "C:\\Users\\gianc\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
+        - "c:\\Users\\gianc\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\gianc\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\gianc\\Downloads\\apache-maven-3.9.9\\bin"
+        - "C:\\Program Files\\Steel Bank Common Lisp\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\gianc\\.cargo\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\gianc\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\gianc\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\gianc\\AppData\\Roaming\\npm"
+        - "C:\\Users\\gianc\\.dotnet\\tools"
+        - "C:\\Users\\gianc\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts"
+        - "C:\\Users\\gianc\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin"
+      CMAKE_INSTALL_PREFIX: "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.22000.0/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/deps/"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/gianc/Downloads/apache-maven-3.9.9/bin/"
+      - "C:/Program Files/Steel Bank Common Lisp/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/gianc/.cargo/bin/"
+      - "C:/Users/gianc/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/gianc/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/gianc/AppData/Local/Python/bin/"
+      - "C:/Users/gianc/AppData/Roaming/npm/"
+      - "C:/Users/gianc/.dotnet/tools/"
+      - "C:/Users/gianc/AppData/Local/Python/pythoncore-3.14-64/Scripts/"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64"
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.22000.0\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
+        - "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug"
+        - "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\deps"
+        - "C:\\Users\\gianc\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
+        - "c:\\Users\\gianc\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\gianc\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\gianc\\Downloads\\apache-maven-3.9.9\\bin"
+        - "C:\\Program Files\\Steel Bank Common Lisp\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\gianc\\.cargo\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\gianc\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\gianc\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\gianc\\AppData\\Roaming\\npm"
+        - "C:\\Users\\gianc\\.dotnet\\tools"
+        - "C:\\Users\\gianc\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts"
+        - "C:\\Users\\gianc\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin"
+      CMAKE_INSTALL_PREFIX: "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.22000.0/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/deps/"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/gianc/Downloads/apache-maven-3.9.9/bin/"
+      - "C:/Program Files/Steel Bank Common Lisp/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/gianc/.cargo/bin/"
+      - "C:/Users/gianc/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/gianc/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/gianc/AppData/Local/Python/bin/"
+      - "C:/Users/gianc/AppData/Roaming/npm/"
+      - "C:/Users/gianc/.dotnet/tools/"
+      - "C:/Users/gianc/AppData/Local/Python/pythoncore-3.14-64/Scripts/"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/mt"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.22000.0/x64/mt.com"
+    found: "C:/Program Files (x86)/Windows Kits/10/bin/10.0.22000.0/x64/mt.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64"
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.22000.0\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
+        - "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug"
+        - "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\deps"
+        - "C:\\Users\\gianc\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
+        - "c:\\Users\\gianc\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\gianc\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\gianc\\Downloads\\apache-maven-3.9.9\\bin"
+        - "C:\\Program Files\\Steel Bank Common Lisp\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\gianc\\.cargo\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\gianc\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\gianc\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\gianc\\AppData\\Roaming\\npm"
+        - "C:\\Users\\gianc\\.dotnet\\tools"
+        - "C:\\Users\\gianc\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts"
+        - "C:\\Users\\gianc\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin"
+      CMAKE_INSTALL_PREFIX: "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.22000.0/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/deps/"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/gianc/Downloads/apache-maven-3.9.9/bin/"
+      - "C:/Program Files/Steel Bank Common Lisp/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/gianc/.cargo/bin/"
+      - "C:/Users/gianc/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/gianc/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/gianc/AppData/Local/Python/bin/"
+      - "C:/Users/gianc/AppData/Roaming/npm/"
+      - "C:/Users/gianc/.dotnet/tools/"
+      - "C:/Users/gianc/AppData/Local/Python/pythoncore-3.14-64/Scripts/"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64"
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.22000.0\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
+        - "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug"
+        - "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\deps"
+        - "C:\\Users\\gianc\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
+        - "c:\\Users\\gianc\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\gianc\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\gianc\\Downloads\\apache-maven-3.9.9\\bin"
+        - "C:\\Program Files\\Steel Bank Common Lisp\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\gianc\\.cargo\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\gianc\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\gianc\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\gianc\\AppData\\Roaming\\npm"
+        - "C:\\Users\\gianc\\.dotnet\\tools"
+        - "C:\\Users\\gianc\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts"
+        - "C:\\Users\\gianc\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin"
+      CMAKE_INSTALL_PREFIX: "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64"
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.22000.0\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
+        - "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug"
+        - "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\deps"
+        - "C:\\Users\\gianc\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
+        - "c:\\Users\\gianc\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\gianc\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\gianc\\Downloads\\apache-maven-3.9.9\\bin"
+        - "C:\\Program Files\\Steel Bank Common Lisp\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\gianc\\.cargo\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\gianc\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\gianc\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\gianc\\AppData\\Roaming\\npm"
+        - "C:\\Users\\gianc\\.dotnet\\tools"
+        - "C:\\Users\\gianc\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts"
+        - "C:\\Users\\gianc\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin"
+      CMAKE_INSTALL_PREFIX: "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out"
+      ENV{INCLUDE}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\include"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.22000.0\\ucrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.22000.0\\um"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.22000.0\\cppwinrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.22000.0\\winrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.22000.0\\shared"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: -nologo;-MD;-Brepro;-W0
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 17.12.12+1cce77968 for .NET Framework
+      Build started 11/07/2026 03:20:09 p. m..
+      
+      Project "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\4.4.0\\CompilerIdCXX\\CompilerIdCXX.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\4.4.0\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      Done Building Project "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\4.4.0\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:00.58
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.22000.0/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/deps/"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/gianc/Downloads/apache-maven-3.9.9/bin/"
+      - "C:/Program Files/Steel Bank Common Lisp/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/gianc/.cargo/bin/"
+      - "C:/Users/gianc/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/gianc/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/gianc/AppData/Local/Python/bin/"
+      - "C:/Users/gianc/AppData/Roaming/npm/"
+      - "C:/Users/gianc/.dotnet/tools/"
+      - "C:/Users/gianc/AppData/Local/Python/pythoncore-3.14-64/Scripts/"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.22000.0/x64/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.22000.0/x64/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.22000.0/x64/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/lld-link"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/lld-link.com"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/lld-link.exe"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/lld-link"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/deps/lld-link.com"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/deps/lld-link.exe"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/deps/lld-link"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/lld-link.com"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/lld-link.exe"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/lld-link"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.com"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.exe"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.com"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.exe"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Users/gianc/Downloads/apache-maven-3.9.9/bin/lld-link.com"
+      - "C:/Users/gianc/Downloads/apache-maven-3.9.9/bin/lld-link.exe"
+      - "C:/Users/gianc/Downloads/apache-maven-3.9.9/bin/lld-link"
+      - "C:/Program Files/Steel Bank Common Lisp/lld-link.com"
+      - "C:/Program Files/Steel Bank Common Lisp/lld-link.exe"
+      - "C:/Program Files/Steel Bank Common Lisp/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/Scripts/lld-link.com"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/Scripts/lld-link.exe"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/Scripts/lld-link"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/lld-link.com"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/lld-link.exe"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/lld-link"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/gianc/.cargo/bin/lld-link.com"
+      - "C:/Users/gianc/.cargo/bin/lld-link.exe"
+      - "C:/Users/gianc/.cargo/bin/lld-link"
+      - "C:/Users/gianc/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/gianc/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/gianc/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/gianc/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/gianc/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/gianc/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/msys64/ucrt64/bin/lld-link.com"
+      - "C:/msys64/ucrt64/bin/lld-link.exe"
+      - "C:/msys64/ucrt64/bin/lld-link"
+      - "C:/Users/gianc/AppData/Local/Python/bin/lld-link.com"
+      - "C:/Users/gianc/AppData/Local/Python/bin/lld-link.exe"
+      - "C:/Users/gianc/AppData/Local/Python/bin/lld-link"
+      - "C:/Users/gianc/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/gianc/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/gianc/AppData/Roaming/npm/lld-link"
+      - "C:/Users/gianc/.dotnet/tools/lld-link.com"
+      - "C:/Users/gianc/.dotnet/tools/lld-link.exe"
+      - "C:/Users/gianc/.dotnet/tools/lld-link"
+      - "C:/Users/gianc/AppData/Local/Python/pythoncore-3.14-64/Scripts/lld-link.com"
+      - "C:/Users/gianc/AppData/Local/Python/pythoncore-3.14-64/Scripts/lld-link.exe"
+      - "C:/Users/gianc/AppData/Local/Python/pythoncore-3.14-64/Scripts/lld-link"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/lld-link.com"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/lld-link.exe"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64"
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.22000.0\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
+        - "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug"
+        - "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\deps"
+        - "C:\\Users\\gianc\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
+        - "c:\\Users\\gianc\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\gianc\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\gianc\\Downloads\\apache-maven-3.9.9\\bin"
+        - "C:\\Program Files\\Steel Bank Common Lisp\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\gianc\\.cargo\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\gianc\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\gianc\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\gianc\\AppData\\Roaming\\npm"
+        - "C:\\Users\\gianc\\.dotnet\\tools"
+        - "C:\\Users\\gianc\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts"
+        - "C:\\Users\\gianc\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin"
+      CMAKE_INSTALL_PREFIX: "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC.cmake:592 (enable_language)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC.cmake:565 (__windows_compiler_msvc_enable_rc)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC-C.cmake:5 (__windows_compiler_msvc)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.22000.0/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/deps/"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/gianc/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/gianc/Downloads/apache-maven-3.9.9/bin/"
+      - "C:/Program Files/Steel Bank Common Lisp/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Python312/"
+      - "C:/Users/gianc/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/gianc/.cargo/bin/"
+      - "C:/Users/gianc/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/gianc/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/gianc/AppData/Local/Python/bin/"
+      - "C:/Users/gianc/AppData/Roaming/npm/"
+      - "C:/Users/gianc/.dotnet/tools/"
+      - "C:/Users/gianc/AppData/Local/Python/pythoncore-3.14-64/Scripts/"
+      - "C:/Users/gianc/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/bin/"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/sbin/"
+      - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/rc.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/rc.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/rc"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.22000.0/x64/rc.com"
+    found: "C:/Program Files (x86)/Windows Kits/10/bin/10.0.22000.0/x64/rc.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64"
+        - "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.22000.0\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
+        - "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug"
+        - "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\deps"
+        - "C:\\Users\\gianc\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
+        - "c:\\Users\\gianc\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\gianc\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\gianc\\Downloads\\apache-maven-3.9.9\\bin"
+        - "C:\\Program Files\\Steel Bank Common Lisp\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\gianc\\.cargo\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\gianc\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\gianc\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\gianc\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\gianc\\AppData\\Roaming\\npm"
+        - "C:\\Users\\gianc\\.dotnet\\tools"
+        - "C:\\Users\\gianc\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts"
+        - "C:\\Users\\gianc\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-jhiy7m"
+      binary: "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-jhiy7m"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: " -nologo -MD -Brepro -W0"
+      CMAKE_C_FLAGS_DEBUG: " -nologo -MD -Brepro -W0"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-jhiy7m'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_345f2.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.12.12+1cce77968 for .NET Framework
+        Build started 11/07/2026 03:20:10 p. m..
+        
+        Project "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jhiy7m\\cmTC_345f2.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jhiy7m\\Debug\\".
+          Creating directory "cmTC_345f2.dir\\Debug\\cmTC_345f2.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_345f2.dir\\Debug\\cmTC_345f2.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_345f2.dir\\Debug\\cmTC_345f2.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /D _MBCS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /MD /Fo"cmTC_345f2.dir\\Debug\\\\" /Fd"cmTC_345f2.dir\\Debug\\vc143.pdb" /external:W0 /TC /errorReport:queue  -Brepro -Brepro "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jhiy7m\\Debug\\cmTC_345f2.exe" /INCREMENTAL /ILK:"cmTC_345f2.dir\\Debug\\cmTC_345f2.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-jhiy7m/Debug/cmTC_345f2.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-jhiy7m/Debug/cmTC_345f2.lib" /MACHINE:X64  /machine:x64 cmTC_345f2.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_345f2.vcxproj -> C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jhiy7m\\Debug\\cmTC_345f2.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_345f2.dir\\Debug\\cmTC_345f2.tlog\\unsuccessfulbuild".
+          Touching "cmTC_345f2.dir\\Debug\\cmTC_345f2.tlog\\cmTC_345f2.lastbuildstate".
+        Done Building Project "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jhiy7m\\cmTC_345f2.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.48
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        link line: [  C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jhiy7m\\Debug\\cmTC_345f2.exe" /INCREMENTAL /ILK:"cmTC_345f2.dir\\Debug\\cmTC_345f2.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-jhiy7m/Debug/cmTC_345f2.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-jhiy7m/Debug/cmTC_345f2.lib" /MACHINE:X64  /machine:x64 cmTC_345f2.dir\\Debug\\CMakeCCompilerABI.obj] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64\\link.exe]
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/HostX64/x64/link.exe 
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.42.34436.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-rjavpq"
+      binary: "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-rjavpq"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -nologo -MD -Brepro -W0"
+      CMAKE_CXX_FLAGS_DEBUG: " -nologo -MD -Brepro -W0"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-rjavpq'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_f476e.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.12.12+1cce77968 for .NET Framework
+        Build started 11/07/2026 03:20:11 p. m..
+        
+        Project "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rjavpq\\cmTC_f476e.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rjavpq\\Debug\\".
+          Creating directory "cmTC_f476e.dir\\Debug\\cmTC_f476e.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_f476e.dir\\Debug\\cmTC_f476e.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_f476e.dir\\Debug\\cmTC_f476e.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /D _MBCS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /MD /Fo"cmTC_f476e.dir\\Debug\\\\" /Fd"cmTC_f476e.dir\\Debug\\vc143.pdb" /external:W0 /TP /errorReport:queue  -Brepro -Brepro "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rjavpq\\Debug\\cmTC_f476e.exe" /INCREMENTAL /ILK:"cmTC_f476e.dir\\Debug\\cmTC_f476e.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-rjavpq/Debug/cmTC_f476e.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-rjavpq/Debug/cmTC_f476e.lib" /MACHINE:X64  /machine:x64 cmTC_f476e.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_f476e.vcxproj -> C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rjavpq\\Debug\\cmTC_f476e.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_f476e.dir\\Debug\\cmTC_f476e.tlog\\unsuccessfulbuild".
+          Touching "cmTC_f476e.dir\\Debug\\cmTC_f476e.tlog\\cmTC_f476e.lastbuildstate".
+        Done Building Project "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rjavpq\\cmTC_f476e.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.51
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        link line: [  C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rjavpq\\Debug\\cmTC_f476e.exe" /INCREMENTAL /ILK:"cmTC_f476e.dir\\Debug\\cmTC_f476e.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-rjavpq/Debug/cmTC_f476e.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-rjavpq/Debug/cmTC_f476e.lib" /MACHINE:X64  /machine:x64 cmTC_f476e.dir\\Debug\\CMakeCXXCompilerABI.obj] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64\\link.exe]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/HostX64/x64/link.exe 
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.42.34436.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckCCompilerFlag.cmake:105 (cmake_check_compiler_flag)"
+      - "cmake/AddIfFlagCompiles.cmake:3 (CHECK_C_COMPILER_FLAG)"
+      - "cmake/CompilerFlags.cmake:5 (add_if_flag_compiles)"
+      - "CMakeLists.txt:34 (include)"
+    checks:
+      - "Performing Test COMPILER_HAS_THOSE_TOGGLES"
+    directories:
+      source: "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-44qgeq"
+      binary: "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-44qgeq"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: " -nologo -MD -Brepro -W0"
+      CMAKE_C_FLAGS_DEBUG: " -nologo -MD -Brepro -W0"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/gianc/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/cmake"
+    buildResult:
+      variable: "COMPILER_HAS_THOSE_TOGGLES"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-44qgeq'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_982b5.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.12.12+1cce77968 for .NET Framework
+        Build started 11/07/2026 03:20:12 p. m..
+        
+        Project "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-44qgeq\\cmTC_982b5.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-44qgeq\\Debug\\".
+          Creating directory "cmTC_982b5.dir\\Debug\\cmTC_982b5.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_982b5.dir\\Debug\\cmTC_982b5.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_982b5.dir\\Debug\\cmTC_982b5.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /D _MBCS /D COMPILER_HAS_THOSE_TOGGLES /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /MD /Fo"cmTC_982b5.dir\\Debug\\\\" /Fd"cmTC_982b5.dir\\Debug\\vc143.pdb" /external:W0 /TC /errorReport:queue  -Brepro -Brepro -Werror=pointer-arith "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-44qgeq\\src.c"
+        cl : command line  error D8021: invalid numeric argument '/Werror=pointer-arith' [C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-44qgeq\\cmTC_982b5.vcxproj]
+        Done Building Project "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-44qgeq\\cmTC_982b5.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-44qgeq\\cmTC_982b5.vcxproj" (default target) (1) ->
+        (ClCompile target) -> 
+          cl : command line  error D8021: invalid numeric argument '/Werror=pointer-arith' [C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-44qgeq\\cmTC_982b5.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.28
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "src/external/glfw/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-5u7e3z"
+      binary: "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-5u7e3z"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: " -nologo -MD -Brepro -W0"
+      CMAKE_C_FLAGS_DEBUG: " -nologo -MD -Brepro -W0"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/gianc/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/cmake;C:/Users/gianc/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/src/external/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-5u7e3z'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_046af.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.12.12+1cce77968 for .NET Framework
+        Build started 11/07/2026 03:20:12 p. m..
+        
+        Project "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5u7e3z\\cmTC_046af.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5u7e3z\\Debug\\".
+          Creating directory "cmTC_046af.dir\\Debug\\cmTC_046af.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_046af.dir\\Debug\\cmTC_046af.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_046af.dir\\Debug\\cmTC_046af.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /D _MBCS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /MD /Fo"cmTC_046af.dir\\Debug\\\\" /Fd"cmTC_046af.dir\\Debug\\vc143.pdb" /external:W0 /TC /errorReport:queue  -Brepro -Brepro "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5u7e3z\\src.c"
+          src.c
+        C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5u7e3z\\src.c(1,10): error C1083: Cannot open include file: 'pthread.h': No such file or directory [C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5u7e3z\\cmTC_046af.vcxproj]
+        Done Building Project "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5u7e3z\\cmTC_046af.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5u7e3z\\cmTC_046af.vcxproj" (default target) (1) ->
+        (ClCompile target) -> 
+          C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5u7e3z\\src.c(1,10): error C1083: Cannot open include file: 'pthread.h': No such file or directory [C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5u7e3z\\cmTC_046af.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.35
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:238 (_threads_check_lib)"
+      - "src/external/glfw/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-4nzf6m"
+      binary: "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-4nzf6m"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: " -nologo -MD -Brepro -W0"
+      CMAKE_C_FLAGS_DEBUG: " -nologo -MD -Brepro -W0"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/gianc/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/cmake;C:/Users/gianc/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/src/external/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-4nzf6m'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_54395.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.12.12+1cce77968 for .NET Framework
+        Build started 11/07/2026 03:20:13 p. m..
+        
+        Project "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4nzf6m\\cmTC_54395.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4nzf6m\\Debug\\".
+          Creating directory "cmTC_54395.dir\\Debug\\cmTC_54395.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_54395.dir\\Debug\\cmTC_54395.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_54395.dir\\Debug\\cmTC_54395.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /D _MBCS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /MD /Fo"cmTC_54395.dir\\Debug\\\\" /Fd"cmTC_54395.dir\\Debug\\vc143.pdb" /external:W0 /TC /errorReport:queue  -Brepro -Brepro "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4nzf6m\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4nzf6m\\Debug\\cmTC_54395.exe" /INCREMENTAL /ILK:"cmTC_54395.dir\\Debug\\cmTC_54395.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-4nzf6m/Debug/cmTC_54395.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-4nzf6m/Debug/cmTC_54395.lib" /MACHINE:X64  /machine:x64 cmTC_54395.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4nzf6m\\cmTC_54395.vcxproj]
+        Done Building Project "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4nzf6m\\cmTC_54395.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4nzf6m\\cmTC_54395.vcxproj" (default target) (1) ->
+        (Link target) -> 
+          LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4nzf6m\\cmTC_54395.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.39
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:239 (_threads_check_lib)"
+      - "src/external/glfw/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-n53t0c"
+      binary: "C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-n53t0c"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: " -nologo -MD -Brepro -W0"
+      CMAKE_C_FLAGS_DEBUG: " -nologo -MD -Brepro -W0"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/gianc/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/cmake;C:/Users/gianc/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/src/external/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-n53t0c'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_e25bd.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.12.12+1cce77968 for .NET Framework
+        Build started 11/07/2026 03:20:14 p. m..
+        
+        Project "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n53t0c\\cmTC_e25bd.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n53t0c\\Debug\\".
+          Creating directory "cmTC_e25bd.dir\\Debug\\cmTC_e25bd.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_e25bd.dir\\Debug\\cmTC_e25bd.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_e25bd.dir\\Debug\\cmTC_e25bd.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /D _MBCS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /MD /Fo"cmTC_e25bd.dir\\Debug\\\\" /Fd"cmTC_e25bd.dir\\Debug\\vc143.pdb" /external:W0 /TC /errorReport:queue  -Brepro -Brepro "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n53t0c\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n53t0c\\Debug\\cmTC_e25bd.exe" /INCREMENTAL /ILK:"cmTC_e25bd.dir\\Debug\\cmTC_e25bd.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-n53t0c/Debug/cmTC_e25bd.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/gianc/Downloads/Rust/raylib_image_tutorial/target/debug/build/raylib-sys-84f1d04ca8b5f052/out/build/CMakeFiles/CMakeScratch/TryCompile-n53t0c/Debug/cmTC_e25bd.lib" /MACHINE:X64  /machine:x64 cmTC_e25bd.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: cannot open file 'pthread.lib' [C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n53t0c\\cmTC_e25bd.vcxproj]
+        Done Building Project "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n53t0c\\cmTC_e25bd.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n53t0c\\cmTC_e25bd.vcxproj" (default target) (1) ->
+        (Link target) -> 
+          LINK : fatal error LNK1104: cannot open file 'pthread.lib' [C:\\Users\\gianc\\Downloads\\Rust\\raylib_image_tutorial\\target\\debug\\build\\raylib-sys-84f1d04ca8b5f052\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n53t0c\\cmTC_e25bd.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.38
+        
+      exitCode: 1
+...

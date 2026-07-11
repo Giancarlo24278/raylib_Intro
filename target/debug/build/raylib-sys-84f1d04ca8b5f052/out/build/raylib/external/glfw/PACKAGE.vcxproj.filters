@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\gianc\Downloads\Rust\raylib_image_tutorial\target\debug\build\raylib-sys-84f1d04ca8b5f052\out\build\CMakeFiles\d58acd1c18767e1f1be11109d60f4382\PACKAGE_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{B1E0AF19-47FD-3982-A808-A4E40FDD328A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
